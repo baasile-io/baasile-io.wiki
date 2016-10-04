@@ -1,4 +1,4 @@
-## Express session
+# Express session
 
 #### `EXPRESS_SESSION_COOKIE_MAX_AGE`
 
