@@ -29,7 +29,7 @@ A variable that is automatically set when configuring the Heroku add-on SendGrid
 #### `NEW_RELIC_NO_CONFIG_FILE`
 
 Because the plat-form is packaged without the file `.newrelic.yml`, this variable must be set to `false`.  
-Otherwise refer to the (New Relic documentation)[https://docs.newrelic.com/docs/agents/nodejs-agent/installation-configuration/install-nodejs-agent]
+Otherwise refer to the [New Relic documentation](https://docs.newrelic.com/docs/agents/nodejs-agent/installation-configuration/install-nodejs-agent)
 
 # SendGrid
 
