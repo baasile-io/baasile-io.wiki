@@ -1,4 +1,12 @@
-# Express session
+# General configuration
+
+#### `NODE_ENV`
+
+Default value `development`. May be `heroku`, `test`.
+
+#### `PORT`
+
+Default value `80`.
 
 #### `EXPRESS_SESSION_COOKIE_MAX_AGE`
 
@@ -8,15 +16,16 @@ Time duration in minutes of a session on the Dashboard.
 
 A secret string that should be randomly generated to hash the session.
 
-# mLab MongoDB
+# Add-ons configuration
+
+## mLab MongoDB
 
 #### `MONGODB_URI`
 
-#### `NODE_ENV`
+A variable that is automatically set when configuring the Heroku add-on mLab MongoDB.  
+The URI of the mongodb database.
 
-#### `PORT`
-
-# New Relic APM
+## New Relic APM
 
 #### `NEW_RELIC_APP_NAME`
 
@@ -38,7 +47,7 @@ Defaulty set with value `stdout` (standard output), may be a path to a log file.
 Because the plat-form is packaged without the file `.newrelic.yml`, this variable must be set to `false`.  
 Otherwise refer to the [New Relic documentation](https://docs.newrelic.com/docs/agents/nodejs-agent/installation-configuration/install-nodejs-agent)
 
-# SendGrid
+## SendGrid
 
 #### `SENDGRID_USERNAME`
 
@@ -50,7 +59,7 @@ The username for the mailer plat-form.
 A variable that is automatically set when configuring the Heroku add-on SendGrid.  
 The password for the mailer plat-form.
 
-# Slack integration
+## Slack integration
 
 #### `SLACK_WEBHOOK_URL`
 
