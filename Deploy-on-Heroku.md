@@ -1,4 +1,4 @@
-## Environment variables
+## Configure
 
 Be sure to declare the following variables:
 - `NODE_ENV=heroku`
