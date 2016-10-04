@@ -2,11 +2,11 @@
 
 #### `EXPRESS_SESSION_COOKIE_MAX_AGE`
 
-Time duration of a session on the Dashboard.
+Time duration in minutes of a session on the Dashboard.
 
 #### `EXPRESS_SESSION_SECRET`
 
-A secret that should randomly generated to hash the session.
+A secret string that should be randomly generated to hash the session.
 
 # mLab MongoDB
 
@@ -20,11 +20,18 @@ A secret that should randomly generated to hash the session.
 
 #### `NEW_RELIC_APP_NAME`
 
-A variable that is automatically set when configuring the Heroku add-on SendGrid.
+A variable that is automatically set when configuring the Heroku add-on New Relic.  
+Replace with the human-readable name of the plat-form.
+
+#### `NEW_RELIC_LOG_LEVEL`
+
+A variable that is automatically set when configuring the Heroku add-on New Relic.  
+Default value `info`, should be `trace` on development environment.
 
 #### `NEW_RELIC_LOG`
 
-#### `NEW_RELIC_LOG_LEVEL`
+A variable that is automatically set when configuring the Heroku add-on New Relic.  
+Defaulty set with value `stdout` (standard output), may be a path to a log file.
 
 #### `NEW_RELIC_NO_CONFIG_FILE`
 
@@ -35,11 +42,13 @@ Otherwise refer to the [New Relic documentation](https://docs.newrelic.com/docs/
 
 #### `SENDGRID_USERNAME`
 
-A variable that is automatically set when configuring the Heroku add-on SendGrid.
+A variable that is automatically set when configuring the Heroku add-on SendGrid.  
+The username for the mailer plat-form.
 
 #### `SENDGRID_PASSWORD`
 
-A variable that is automatically set when configuring the Heroku add-on SendGrid.
+A variable that is automatically set when configuring the Heroku add-on SendGrid.  
+The password for the mailer plat-form.
 
 # Slack integration
 
