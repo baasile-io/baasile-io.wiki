@@ -63,5 +63,10 @@ The password for the mailer plat-form.
 
 #### `SLACK_WEBHOOK_URL`
 
-The URI to allow webhooks from the plate-form to Slack.  
+The URI where to send webhooks from the platform to Slack.  
 Slack must also be configured to allow webhooks.
+
+#### `SLACK_CHANNEL_SUFFIX`
+
+Default channel is built with the concatenated strings `#notif_` and this environment variable.  
+Default to `development`.
