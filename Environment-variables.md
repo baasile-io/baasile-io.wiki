@@ -70,3 +70,17 @@ Slack must also be configured to allow webhooks.
 
 Default channel is built with the concatenated strings `#notif_` and this environment variable.  
 Default to `development`.
+
+## AWS S3
+
+#### `AWS_ACCESS_KEY_ID`
+
+The client ID.
+
+#### `AWS_SECRET_ACCESS_KEY`
+
+The secret key.
+
+#### `S3_BUCKET`
+
+The name of the S3 bucket.
