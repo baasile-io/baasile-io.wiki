@@ -81,6 +81,10 @@ The client ID.
 
 The secret key.
 
+#### `AWS_DEFAULT_REGION` 
+
+The region to use.
+
 #### `S3_BUCKET`
 
 The name of the S3 bucket.
