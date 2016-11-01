@@ -1,4 +1,4 @@
-# Heroku
+# Deploy on Heroku
 
 ## Configuration file
 
