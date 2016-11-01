@@ -16,17 +16,17 @@ Time duration in minutes of a session on the Dashboard.
 
 A secret string that should be randomly generated to hash the session.
 
-# Database
+## Database
 
-## MongoDB
+### MongoDB
 
 #### `MONGODB_URI`
 
 The URI of the mongodb database.
 
-# Assets server
+## Assets server
 
-## AWS S3
+### AWS S3
 
 #### `AWS_ACCESS_KEY_ID`
 
@@ -44,9 +44,9 @@ The region to use.
 
 The name of the S3 bucket.
 
-# Notifications
+## Notifications
 
-## Slack
+### Slack
 
 #### `SLACK_WEBHOOK_URL`
 
