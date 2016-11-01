@@ -16,7 +16,7 @@ Time duration in minutes of a session on the Dashboard.
 
 A secret string that should be randomly generated to hash the session.
 
-# Add-ons configuration
+# Database
 
 ## MongoDB
 
@@ -24,7 +24,43 @@ A secret string that should be randomly generated to hash the session.
 
 The URI of the mongodb database.
 
-## New Relic APM
+# Assets server
+
+## AWS S3
+
+#### `AWS_ACCESS_KEY_ID`
+
+The client ID.
+
+#### `AWS_SECRET_ACCESS_KEY`
+
+The secret key.
+
+#### `AWS_DEFAULT_REGION` 
+
+The region to use.
+
+#### `S3_BUCKET`
+
+The name of the S3 bucket.
+
+# Notifications
+
+## Slack
+
+#### `SLACK_WEBHOOK_URL`
+
+The URI where to send webhooks from the platform to Slack.  
+Slack must also be configured to allow webhooks.
+
+#### `SLACK_CHANNEL_SUFFIX`
+
+Default channel is built with the concatenated strings `#notif_` and this environment variable.  
+Default to `development`.
+
+# Add-ons for deployment on Heroku
+
+## New Relic APM (monitoring)
 
 #### `NEW_RELIC_APP_NAME`
 
@@ -46,7 +82,7 @@ Defaulty set with value `stdout` (standard output), may be a path to a log file.
 Because the plat-form is packaged without the file `.newrelic.yml`, this variable must be set to `false`.  
 Otherwise refer to the [New Relic documentation](https://docs.newrelic.com/docs/agents/nodejs-agent/installation-configuration/install-nodejs-agent)
 
-## SendGrid
+## SendGrid (mail server)
 
 #### `SENDGRID_USERNAME`
 
@@ -57,33 +93,3 @@ The username for the mailer plat-form.
 
 A variable that is automatically set when configuring the Heroku add-on SendGrid.  
 The password for the mailer plat-form.
-
-## Slack integration
-
-#### `SLACK_WEBHOOK_URL`
-
-The URI where to send webhooks from the platform to Slack.  
-Slack must also be configured to allow webhooks.
-
-#### `SLACK_CHANNEL_SUFFIX`
-
-Default channel is built with the concatenated strings `#notif_` and this environment variable.  
-Default to `development`.
-
-## AWS S3
-
-#### `AWS_ACCESS_KEY_ID`
-
-The client ID.
-
-#### `AWS_SECRET_ACCESS_KEY`
-
-The secret key.
-
-#### `AWS_DEFAULT_REGION` 
-
-The region to use.
-
-#### `S3_BUCKET`
-
-The name of the S3 bucket.
