@@ -18,11 +18,10 @@ A secret string that should be randomly generated to hash the session.
 
 # Add-ons configuration
 
-## mLab MongoDB
+## MongoDB
 
 #### `MONGODB_URI`
 
-A variable that is automatically set when configuring the Heroku add-on mLab MongoDB.  
 The URI of the mongodb database.
 
 ## New Relic APM
