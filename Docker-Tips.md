@@ -14,6 +14,6 @@ docker rmi $(docker images -q)
 ## Error: Port is already allocated
 
 ```
-sudo lsof -i :PORT
-sudo kill -9 PORT
+sudo lsof -i :PORT  # get PID
+sudo kill -9 PID
 ```
