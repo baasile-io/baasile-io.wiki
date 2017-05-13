@@ -13,3 +13,4 @@ web: node bin/www.js
 Be sure to declare the following variables at least:
 - `NODE_ENV=heroku`
 - `NEW_RELIC_NO_CONFIG_FILE=false`
+- `TZ=Europe/Paris`
